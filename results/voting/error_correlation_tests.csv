@@ -1,0 +1,13 @@
+hypothesis,mode,stat,value,ci_lo,ci_hi,p,note
+H1a,direct,mean phi within - across family,0.05475716942202791,,,0.15358464153584642,"permutation of family labels, 10000"
+H1b,direct,"phi(qwen3-4b, qwen3-4b-8bit)",0.8003057867478442,0.7799684570837953,0.8196842691835247,,supported if phi > 0.7
+H1c,direct,k=3 beta_families,0.13925809314889934,0.04980745574496964,0.22870873055282903,0.0024769676562430756,165 committees; R2=0.668; supported if beta_families > beta_params
+H1c,direct,k=3 beta_mean_log_params,-0.8050954056332222,-0.8945460430371519,-0.7156447682292926,6.7632034686169535e-40,165 committees; R2=0.668; supported if beta_families > beta_params
+H1c,direct,k=5 beta_families,0.1179683632907786,0.06995040565027384,0.16598632093128335,1.8825927690623138e-06,462 committees; R2=0.726; supported if beta_families > beta_params
+H1c,direct,k=5 beta_mean_log_params,-0.848599481073419,-0.8966174387139237,-0.8005815234329142,1.6039766469986927e-130,462 committees; R2=0.726; supported if beta_families > beta_params
+H1a,cot,mean phi within - across family,0.04094824409947234,,,0.1730826917308269,"permutation of family labels, 10000"
+H1b,cot,"phi(qwen3-4b, qwen3-4b-8bit)",0.7337479598890411,0.6857337811343739,0.7760856326453354,,supported if phi > 0.7
+H1c,cot,k=3 beta_families,0.10798086126215145,0.014512969049504762,0.20144875347479813,0.023831009062537777,165 committees; R2=0.637; supported if beta_families > beta_params
+H1c,cot,k=3 beta_mean_log_params,-0.7908151650009934,-0.88428305721364,-0.6973472727883467,4.505706567419071e-37,165 committees; R2=0.637; supported if beta_families > beta_params
+H1c,cot,k=5 beta_families,0.08633825268848805,0.035383415283883474,0.13729309009309262,0.0009392796271826897,462 committees; R2=0.692; supported if beta_families > beta_params
+H1c,cot,k=5 beta_mean_log_params,-0.8306060569702395,-0.8815608943748441,-0.7796512195656349,4.12754431917175e-119,462 committees; R2=0.692; supported if beta_families > beta_params

@@ -1,0 +1,23 @@
+Machine model: Mac16,12
+OS version: 25E5
+
+*** Sampled system activity (Tue Nov 24 08:30:00 2026 +0100) (200.45ms elapsed) ***
+
+**** Processor usage ****
+
+E-Cluster HW active frequency: 1020 MHz
+CPU Power: 812 mW
+GPU Power: 35 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 847 mW
+
+**** GPU usage ****
+
+GPU HW active frequency: 338 MHz
+
+*** Sampled system activity (Tue Nov 24 08:30:00 2026 +0100) (201.02ms elapsed) ***
+
+CPU Power: 1500 mW
+GPU Power: 9000 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 10500 mW

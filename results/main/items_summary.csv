@@ -1,0 +1,7 @@
+dataset,calib,test,total,cot_subset
+arc_challenge,234,938,1172,500
+commonsense_qa,244,977,1221,0
+gsm8k,100,400,500,500
+hellaswag,200,800,1000,0
+mmlu_pro,296,1204,1500,500
+total,1074,4319,5393,1500

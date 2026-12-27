@@ -1,0 +1,11 @@
+mode,mechanism,acc,n_items
+cot,delegate_raw,0.5446517412935322,1206
+cot,delegate_recal,0.7603648424543947,1206
+cot,delegate_incentive_raw,0.6079720445392087,1206
+cot,oracle,0.9427860696517413,1206
+cot,best_single(qwen3-8b),0.785240464344942,1206
+direct,delegate_raw,0.5123671004507953,3919
+direct,delegate_recal,0.6915029344220465,3919
+direct,delegate_incentive_raw,0.540063670275459,3919
+direct,oracle,0.926511865271753,3919
+direct,best_single(qwen3-8b),0.7177851492727737,3919

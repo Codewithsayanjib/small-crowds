@@ -1,0 +1,12 @@
+agent_id,repo,revision,family,params_b,bits,disk_gb,load_s,letter_fallback,mcq_preds,mcq_gold,mcq_conf_mean,gsm_pred,gsm_gold,gsm_parse_ok,gsm_gen_tokens,gsm_tok_per_s,peak_mem_gb,ok
+qwen3-0.6b,mlx-community/Qwen3-0.6B-4bit,73e3e38d981303bc594367cd910ea6eb48349da8,qwen,0.6,4,0.351,29.47,False,BCB,GCB,0.779,694.0,694.0,False,132,196.7,0.62,True
+llama3.2-1b,mlx-community/Llama-3.2-1B-Instruct-4bit,08231374eeacb049a0eade7922910865b8fce912,llama,1.2,4,0.713,33.39,False,EBB,GCB,0.788,30296.0,694.0,False,203,120.6,0.99,True
+qwen3-1.7b,mlx-community/Qwen3-1.7B-4bit,3b1b1768f8f8cf8351c712464f906e86c2b8269e,qwen,1.7,4,0.984,72.22,False,GCB,GCB,0.988,694.0,694.0,True,160,81.5,1.26,True
+llama3.2-3b,mlx-community/Llama-3.2-3B-Instruct-4bit,7f0dc925e0d0afb0322d96f9255cfddf2ba5636e,llama,3.2,4,1.825,53.67,False,GCB,GCB,0.816,714.0,694.0,True,99,44.1,2.11,True
+phi4-mini,mlx-community/Phi-4-mini-instruct-4bit,ac1c269cb4222a4e136a3d09edad301056c1f36a,phi,3.8,4,2.18,65.58,False,GCB,GCB,0.855,694.0,694.0,True,130,40.8,2.4,True
+qwen3-4b,mlx-community/Qwen3-4B-4bit,4dcb3d101c2a062e5c1d4bb173588c54ea6c4d25,qwen,4.0,4,2.279,199.21,False,GCB,GCB,0.998,694.0,694.0,True,121,38.2,2.61,True
+qwen3-4b-8bit,mlx-community/Qwen3-4B-8bit,0348ad770d2ae658ca47b0579b2d2c37b20bbcac,qwen,4.0,8,4.29,139.51,False,GCB,GCB,0.999,694.0,694.0,True,132,21.8,4.54,True
+qwen3-8b,mlx-community/Qwen3-8B-4bit,545dc4251c05440727734bcd94334791f6ab0192,qwen,8.2,4,4.624,129.97,False,GCB,GCB,1.0,694.0,694.0,True,108,20.4,4.85,True
+gemma3-1b,mlx-community/gemma-3-1b-it-4bit,2d44e83dc9e80843d22fb941d3d699a0b1351aa6,gemma,1.0,4,0.772,14.56,False,IBB,GCB,0.841,694.0,694.0,True,115,133.7,0.9,True
+smollm3-3b,mlx-community/SmolLM3-3B-4bit,d3a7e0594d6642dbcfb7d149bed8b0bdf49f95ce,smollm,3.1,4,1.747,61.31,False,GCB,GCB,0.998,794.0,694.0,True,119,47.4,2.18,True
+gemma3-4b,mlx-community/gemma-3-4b-it-4bit,93724907d4ed1745d2fe50baadf3b0b01a65abf2,gemma,4.3,4,3.44,79.54,False,GCB,GCB,1.0,694.0,694.0,True,101,36.4,2.78,True

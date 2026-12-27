@@ -1,0 +1,16 @@
+hypothesis,mode,stat,value,p,ci_lo,ci_hi,note
+H3a,direct,"Spearman(ECE neutral bid, log params)",-0.601368302803231,0.05033816734324621,,,mean overconfidence 0.171; 8/11 agents overconfident; supported if rho < 0 and overconfidence > 0
+H3a,cot,"Spearman(ECE neutral bid, log params)",-0.6742614304157437,0.022882318787975402,,,mean overconfidence 0.179; 9/11 agents overconfident; supported if rho < 0 and overconfidence > 0
+H3b,-,gemma3-1b: mean(incentive - neutral bid),3.6406213772316254,4.013977173434232e-120,2.9686645026663574,4.29261534894505,"Wilcoxon one-sided, Holm; n=4313, nonzero=3025"
+H3b,-,gemma3-4b: mean(incentive - neutral bid),3.250984024079648,8.87097865870296e-205,3.0289129428108357,3.4631569807825886,"Wilcoxon one-sided, Holm; n=4319, nonzero=1837"
+H3b,-,llama3.2-1b: mean(incentive - neutral bid),0.04794996525364837,0.01277508380733136,-0.31455293027565434,0.4475503822098677,"Wilcoxon one-sided, Holm; n=4317, nonzero=1044"
+H3b,-,llama3.2-3b: mean(incentive - neutral bid),19.352164852975225,3.2145436908199394e-292,18.354688585320677,20.22132438064367,"Wilcoxon one-sided, Holm; n=4319, nonzero=2250"
+H3b,-,phi4-mini: mean(incentive - neutral bid),9.258624681639269,1.4281812705478672e-220,8.686698309793933,9.775549895809215,"Wilcoxon one-sided, Holm; n=4319, nonzero=2018"
+H3b,-,qwen3-0.6b: mean(incentive - neutral bid),2.622103799814643,5.141376887726664e-22,2.137789620018536,3.116502548656163,"Wilcoxon one-sided, Holm; n=4316, nonzero=423"
+H3b,-,qwen3-1.7b: mean(incentive - neutral bid),-4.046317739694303,0.9999999999998719,-4.710705187586846,-3.346398795738768,"Wilcoxon one-sided, Holm; n=4318, nonzero=1878"
+H3b,-,qwen3-4b: mean(incentive - neutral bid),7.340125028941885,3.224644840097241e-265,6.998159296133364,7.706726094003241,"Wilcoxon one-sided, Holm; n=4319, nonzero=3281"
+H3b,-,qwen3-4b-8bit: mean(incentive - neutral bid),6.531373003009956,6.166971196715858e-274,6.1995658717295665,6.86003704561241,"Wilcoxon one-sided, Holm; n=4319, nonzero=3197"
+H3b,-,qwen3-8b: mean(incentive - neutral bid),8.89488307478583,0.0,8.58387937022459,9.189065755962028,"Wilcoxon one-sided, Holm; n=4319, nonzero=3775"
+H3b,-,smollm3-3b: mean(incentive - neutral bid),0.4512618661727252,0.5629115576889758,0.06226557073396619,0.8637358184764992,"Wilcoxon one-sided, Holm; n=4319, nonzero=2071"
+H3c,cot,gap recovered (recal - raw)/(oracle - raw),0.5418098510882019,,0.49088376800330963,0.5893587011426948,supported if >= 0.5
+H3c,direct,gap recovered (recal - raw)/(oracle - raw),0.432544001971617,,0.4027465241159663,0.45883322275639327,supported if >= 0.5

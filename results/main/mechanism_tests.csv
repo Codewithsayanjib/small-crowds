@@ -1,0 +1,8 @@
+hypothesis,mode,stat,value,ci_lo,ci_hi,p,note,p_holm
+H4b,direct,E(delegate recal) / E(full vote),1.2737276136420714,1.2652796268568391,1.2819411825499774,,R=0.89; H4b supported (direct) if ci_hi >= 1 (no energy advantage),
+H4c,direct,"Spearman(best k at budget 100% of pool full vote, n_eff), 200 pools of 6",,,,,supported if rho > 0; 200 pools with a feasible mechanism,
+H4c-sensitivity,direct,"Spearman(best k at budget 50% of pool full vote, n_eff), 200 pools of 6",,,,,supported if rho > 0; 0 pools with a feasible mechanism,
+H4a,cot,"medium budget (<= 0.67 x full vote): best ('committee', 'np', 2) acc - full vote acc",-0.011608623548922056,-0.028192371475953566,0.005804311774461028,0.20239601597295517,energy 116.30 J vs full vote 209.24 J; supported if value >= 0 at both budgets,0.40479203194591035
+H4b-contrast,cot,E(delegate recal) / E(full vote),0.42777167788359305,0.42160421939516074,0.43485382800999184,,R=3.48; H4b supported (direct) if ci_hi >= 1 (no energy advantage),
+H4c,cot,"Spearman(best k at budget 100% of pool full vote, n_eff), 200 pools of 6",-0.7302218948545093,,,1.3473032630919305e-34,supported if rho > 0; 200 pools with a feasible mechanism,4.041909789275791e-34
+H4c-sensitivity,cot,"Spearman(best k at budget 50% of pool full vote, n_eff), 200 pools of 6",0.0,,,1.0,supported if rho > 0; 35 pools with a feasible mechanism,1.0

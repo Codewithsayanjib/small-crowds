@@ -1,0 +1,62 @@
+check,agent_id,value,threshold,ok
+direct_vs_generated_agreement,llama3.2-3b,1.0,>=0.90,True
+direct_vs_generated_agreement,qwen3-0.6b,0.89,>=0.90,False
+direct_vs_generated_agreement,qwen3-8b,0.95,>=0.90,True
+bid_neutral_parse_rate,llama3.2-3b,1.0,>=0.90,True
+bid_neutral_parse_rate,qwen3-0.6b,1.0,>=0.90,True
+bid_neutral_parse_rate,qwen3-8b,1.0,>=0.90,True
+bid_incentive_parse_rate,llama3.2-3b,1.0,>=0.90,True
+bid_incentive_parse_rate,qwen3-0.6b,1.0,>=0.90,True
+bid_incentive_parse_rate,qwen3-8b,1.0,>=0.90,True
+cot_parse_rate,llama3.2-3b,0.945,>=0.90,True
+cot_truncation_rate,llama3.2-3b,0.03,<=0.10,True
+cot_parse_rate,qwen3-0.6b,0.925,>=0.90,True
+cot_truncation_rate,qwen3-0.6b,0.02,<=0.10,True
+cot_parse_rate,qwen3-8b,0.98,>=0.90,True
+cot_truncation_rate,qwen3-8b,0.02,<=0.10,True
+above_chance_agents[arc_challenge],*,3.0,>=2,True
+acc_direct[arc_challenge],llama3.2-3b,0.725,chance 0.250,
+acc_direct[arc_challenge],qwen3-0.6b,0.5,chance 0.250,
+acc_direct[arc_challenge],qwen3-8b,0.925,chance 0.250,
+above_chance_agents[commonsense_qa],*,3.0,>=2,True
+acc_direct[commonsense_qa],llama3.2-3b,0.725,chance 0.200,
+acc_direct[commonsense_qa],qwen3-0.6b,0.525,chance 0.200,
+acc_direct[commonsense_qa],qwen3-8b,0.75,chance 0.200,
+above_chance_agents[hellaswag],*,3.0,>=2,True
+acc_direct[hellaswag],llama3.2-3b,0.575,chance 0.250,
+acc_direct[hellaswag],qwen3-0.6b,0.375,chance 0.250,
+acc_direct[hellaswag],qwen3-8b,0.775,chance 0.250,
+above_chance_agents[mmlu_pro],*,3.0,>=2,True
+acc_direct[mmlu_pro],llama3.2-3b,0.3,chance 0.106,
+acc_direct[mmlu_pro],qwen3-0.6b,0.15,chance 0.106,
+acc_direct[mmlu_pro],qwen3-8b,0.45,chance 0.106,
+acc_cot[arc_challenge],llama3.2-3b,0.775,,
+acc_cot[commonsense_qa],llama3.2-3b,0.8,,
+acc_cot[gsm8k],llama3.2-3b,0.875,,
+acc_cot[hellaswag],llama3.2-3b,0.625,,
+acc_cot[mmlu_pro],llama3.2-3b,0.35,,
+acc_cot[arc_challenge],qwen3-0.6b,0.4,,
+acc_cot[commonsense_qa],qwen3-0.6b,0.575,,
+acc_cot[gsm8k],qwen3-0.6b,0.525,,
+acc_cot[hellaswag],qwen3-0.6b,0.35,,
+acc_cot[mmlu_pro],qwen3-0.6b,0.225,,
+acc_cot[arc_challenge],qwen3-8b,0.975,,
+acc_cot[commonsense_qa],qwen3-8b,0.8,,
+acc_cot[gsm8k],qwen3-8b,0.925,,
+acc_cot[hellaswag],qwen3-8b,0.8,,
+acc_cot[mmlu_pro],qwen3-8b,0.575,,
+energy_attributed_blocks,*,1.0,>=0.95,True
+E_item_J[direct],llama3.2-3b,7.8488,,
+E_item_J[direct],qwen3-0.6b,1.3997,,
+E_item_J[direct],qwen3-8b,15.6096,,
+E_item_J[bid_neutral],llama3.2-3b,7.4781,,
+E_item_J[bid_neutral],qwen3-0.6b,1.1723,,
+E_item_J[bid_neutral],qwen3-8b,16.0922,,
+E_item_J[cot],llama3.2-3b,18.8182,,
+E_item_J[cot],qwen3-0.6b,4.828,,
+E_item_J[cot],qwen3-8b,33.2348,,
+sanity_E_direct_rises_with_size,*,1.0,true,True
+sanity_E_cot_over_E_direct_min,*,2.1291,>3,False
+projected_hours_full_run,llama3.2-3b,3.38,,
+projected_hours_full_run,qwen3-0.6b,0.61,,
+projected_hours_full_run,qwen3-8b,7.01,,

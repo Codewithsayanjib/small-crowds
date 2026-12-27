@@ -1,0 +1,5 @@
+hypothesis,mode,stat,value,ci_lo,ci_hi,p,note
+H2a,cot,R2(n_eff) - R2(k),0.0768932217347722,0.05166994232804686,0.10237170439738195,,"R2 n_eff=0.090, R2 k=0.014; y=plurality - best member; 2874 committee x dataset rows; supported if > 0"
+H2a,direct,R2(n_eff) - R2(k),0.146995965994564,0.12238321017516277,0.17112803851536448,,"R2 n_eff=0.148, R2 k=0.001; y=plurality - best member; 3832 committee x dataset rows; supported if > 0"
+H2b,cot,slope of (NP - plurality) on std(member acc),0.18148170684886034,0.15811724771533134,0.20484616598238933,1.5111137251133507e-49,R2=0.108; mean NP-plurality=0.0253; supported if slope > 0
+H2b,direct,slope of (NP - plurality) on std(member acc),0.26131546909710757,0.2445585309816391,0.27807240721257603,6.859179199775036e-184,R2=0.196; mean NP-plurality=0.0196; supported if slope > 0

@@ -1,0 +1,6 @@
+rule,k,acc,best_single,best_acc,gain,ci_lo,ci_hi,n,share_beating_best_member
+plurality,11,0.8175,qwen3-8b,0.825,-0.0075,-0.03625,0.02,800,
+np,11,0.8275,qwen3-8b,0.825,0.0025,-0.0225,0.02875,800,
+"plurality, all k=3 committees",3,0.7464090909090909,,,,,,165,0.17575757575757575
+"plurality, all k=5 committees",5,0.7817694805194806,,,,,,462,0.15800865800865802
+"plurality, all k=7 committees",7,0.7996212121212121,,,,,,330,0.15757575757575756

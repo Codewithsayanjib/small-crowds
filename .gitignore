@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+._*
+.env
+hf_cache/
+logs/
+data/power/
+data/my_run/

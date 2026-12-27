@@ -1,0 +1,13 @@
+mode,quantity,mae,mean_pred_minus_obs,n,pred,obs
+cot,"committee plurality acc, beta_binomial model",0.11143451722711406,-0.1107146902973701,2874.0,,
+cot,"committee plurality acc, independent model",0.08828727653171141,-0.05187436936389518,2874.0,,
+cot,"committee plurality acc, EXT plurality, correlated (beta-binomial + Polya wrong votes) model",0.04372528274170089,-0.02159719638016783,2874.0,,
+cot,"committee plurality acc, EXT plurality, independent (uniform wrong votes) model",0.10793558259426099,0.10266868684441319,2874.0,,
+direct,"committee plurality acc, beta_binomial model",0.10154471090776553,-0.10148364541041761,3832.0,,
+direct,"committee plurality acc, independent model",0.09071774787596998,-0.06436647956272502,3832.0,,
+direct,"committee plurality acc, EXT plurality, correlated (beta-binomial + Polya wrong votes) model",0.03910038863759445,-0.030128767853207415,3832.0,,
+direct,"committee plurality acc, EXT plurality, independent (uniform wrong votes) model",0.09711777999821644,0.0933984110723816,3832.0,,
+cot,delegation (recal) acc,0.045757606525197114,,,0.8061224489795918,0.7603648424543947
+cot,crossover budget J (committee beats delegation),32.428756322532195,,,148.73229077561817,116.30353445308597
+direct,delegation (recal) acc,0.01794265079355928,,,0.7094455852156057,0.6915029344220465
+direct,crossover budget J (committee beats delegation),,,,,79.29975974753546
